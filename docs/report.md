@@ -100,15 +100,15 @@ files keep the name `897cfdb4d6`. Running `bench.py --ball-weights roboflow` giv
 The free-text `tag` column of `results/log.csv` was written in German during development and is quoted
 verbatim where this report names a row.
 
-## 4. Results: baseline to today
+## 4. Results: baseline to final
 
-"Today" is pipeline `897cfdb4d6`, the frozen version. The baseline (`e3cd711231`) was **not** benchmarked
+"Final" is pipeline `897cfdb4d6`, the frozen version. The baseline (`e3cd711231`) was **not** benchmarked
 on game 9 or on test: test may be touched only once. All test numbers in this report belong to
 `897cfdb4d6`. Two later attempts (version 2, a referee rule, and version 3, the same rule with a goalkeeper
 exception) were made after the test measurement, were measured on train and valid only, and were both rejected;
 the pipeline stays at `897cfdb4d6` (section 6).
 
-| Metric | Baseline valid | Today valid | Today game 9 (24.12.) | Game 9 first run (23.12., `f54a536d6e`) | Today test |
+| Metric | Baseline valid | Final valid | Final game 9 (24.12.) | Game 9 first run (23.12., `f54a536d6e`) | Final test |
 |---|---|---|---|---|---|
 | Clips | 58 | 58 | 20 | 20 | 49 |
 | Usable frames | 94.3 % | 100.0 % | 100.0 % | 100.0 % | 100.0 % |

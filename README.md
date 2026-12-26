@@ -49,7 +49,7 @@ of the TV picture). Details: [`docs/report.md`](docs/report.md), section 2.
 ## Results
 
 SoccerNet-GSR, 30-second clips, every 2nd frame, 5 m matching tolerance. Baseline = first working version
-(`e3cd711231`), today = frozen pipeline `897cfdb4d6`. The test split (games 7, 8, 11) was run once, after
+(`e3cd711231`), final = frozen pipeline `897cfdb4d6`. The test split (games 7, 8, 11) was run once, after
 all decisions had been made on train/valid.
 
 This repository is a cleaned snapshot of an internal development history. Git hashes in `results/log.csv`
@@ -57,7 +57,7 @@ and `docs/report.md` refer to that internal history; the pipeline key (a hash of
 weights and the stride) is what identifies a measured version. Since the code comments were translated for
 publication, `bench.py` prints the key `af821eb54c` for the same code as `897cfdb4d6` (report, section 3).
 
-| Metric | Baseline, valid (58 clips) | Today, valid (58 clips) | Today, test (49 clips) |
+| Metric | Baseline, valid (58 clips) | Final, valid (58 clips) | Final, test (49 clips) |
 |---|---|---|---|
 | Foot-point error, median / p90 | 6.18 / 24.83 m | 0.37 / 1.16 m | 0.39 / 1.64 m |
 | Foot points within 2 m | 12.9 % | 96.4 % | 92.1 % |
