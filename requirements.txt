@@ -1,0 +1,14 @@
+# Versions the published numbers were produced with (Python 3.13, macOS, MPS).
+# Newer versions will probably work, but detections and therefore the numbers can differ slightly.
+ultralytics==8.4.231
+torch==2.15.0
+torchvision==0.29.2
+lap==0.5.14
+opencv-python==5.1.0.95
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pytest==9.2.0
+sn-trackeval==0.4.0

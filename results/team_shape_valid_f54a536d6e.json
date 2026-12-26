@@ -1,0 +1,4265 @@
+{
+ "split": "valid",
+ "key": "f54a536d6e",
+ "min_vis": 8,
+ "hold_s": 1.0,
+ "spiele": {
+  "2": {
+   "A": {
+    "pipeline": {
+     "mit_ball": {
+      "bilder": 1847,
+      "bilder_sichtbar": 617,
+      "hoehe": 33.08,
+      "laenge": 18.81,
+      "breite": 28.37,
+      "schwerpunkt_x": 42.42,
+      "formation": "2-4-4",
+      "rollen": [
+       [
+        -5.6,
+        -1.4
+       ],
+       [
+        5.6,
+        -11.2
+       ],
+       [
+        3.6,
+        1.3
+       ],
+       [
+        -1.5,
+        6.0
+       ],
+       [
+        -8.6,
+        6.6
+       ],
+       [
+        -1.0,
+        -6.8
+       ],
+       [
+        7.4,
+        -4.3
+       ],
+       [
+        6.5,
+        9.4
+       ],
+       [
+        -3.8,
+        15.4
+       ],
+       [
+        -3.0,
+        -12.9
+       ]
+      ],
+      "linien_x": [
+       -7.1,
+       -2.33,
+       5.77
+      ],
+      "linienabstaende": [
+       4.78,
+       8.1
+      ],
+      "zonen": [
+       0.0614,
+       0.27,
+       0.0644,
+       0.1355,
+       0.2192,
+       0.048,
+       0.0374,
+       0.1227,
+       0.0414
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 2295,
+      "bilder_sichtbar": 817,
+      "hoehe": 26.49,
+      "laenge": 18.74,
+      "breite": 29.17,
+      "schwerpunkt_x": 34.1,
+      "formation": "5-2-2-1",
+      "rollen": [
+       [
+        -6.0,
+        -3.2
+       ],
+       [
+        -0.0,
+        -6.8
+       ],
+       [
+        -3.7,
+        16.2
+       ],
+       [
+        -2.2,
+        7.6
+       ],
+       [
+        10.7,
+        2.3
+       ],
+       [
+        4.8,
+        -9.5
+       ],
+       [
+        5.3,
+        8.4
+       ],
+       [
+        -3.5,
+        -14.0
+       ],
+       [
+        -5.7,
+        3.5
+       ],
+       [
+        1.3,
+        -0.1
+       ]
+      ],
+      "linien_x": [
+       -4.22,
+       0.65,
+       6.93
+      ],
+      "linienabstaende": [
+       4.87,
+       6.28
+      ],
+      "zonen": [
+       0.0361,
+       0.3205,
+       0.1445,
+       0.1222,
+       0.2013,
+       0.0374,
+       0.031,
+       0.0839,
+       0.0232
+      ]
+     }
+    },
+    "gt": {
+     "mit_ball": {
+      "bilder": 1608,
+      "bilder_sichtbar": 695,
+      "hoehe": 38.5,
+      "laenge": 19.87,
+      "breite": 30.16,
+      "schwerpunkt_x": 48.6,
+      "formation": "2-3-2-3",
+      "rollen": [
+       [
+        7.4,
+        5.8
+       ],
+       [
+        -3.8,
+        -5.6
+       ],
+       [
+        7.1,
+        -6.9
+       ],
+       [
+        -1.6,
+        4.7
+       ],
+       [
+        2.9,
+        -1.8
+       ],
+       [
+        -2.9,
+        -14.9
+       ],
+       [
+        3.6,
+        12.9
+       ],
+       [
+        6.2,
+        -13.3
+       ],
+       [
+        -7.8,
+        12.5
+       ],
+       [
+        -9.6,
+        4.1
+       ]
+      ],
+      "linien_x": [
+       -8.7,
+       -2.77,
+       5.44
+      ],
+      "linienabstaende": [
+       5.93,
+       8.21
+      ],
+      "zonen": [
+       0.0255,
+       0.137,
+       0.1052,
+       0.1278,
+       0.2493,
+       0.0654,
+       0.0625,
+       0.1807,
+       0.0465
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 2249,
+      "bilder_sichtbar": 1108,
+      "hoehe": 15.63,
+      "laenge": 14.99,
+      "breite": 22.84,
+      "schwerpunkt_x": 22.42,
+      "formation": "3-4-3",
+      "rollen": [
+       [
+        -0.8,
+        -1.2
+       ],
+       [
+        5.0,
+        8.9
+       ],
+       [
+        -4.3,
+        11.6
+       ],
+       [
+        -1.0,
+        -12.3
+       ],
+       [
+        -0.7,
+        6.8
+       ],
+       [
+        6.8,
+        2.0
+       ],
+       [
+        -5.8,
+        -6.6
+       ],
+       [
+        5.5,
+        -6.8
+       ],
+       [
+        -5.4,
+        4.0
+       ],
+       [
+        0.7,
+        -4.7
+       ]
+      ],
+      "linien_x": [
+       -5.17,
+       -0.45,
+       5.77
+      ],
+      "linienabstaende": [
+       4.72,
+       6.22
+      ],
+      "zonen": [
+       0.0371,
+       0.4524,
+       0.1409,
+       0.0801,
+       0.1233,
+       0.0342,
+       0.0148,
+       0.0864,
+       0.0309
+      ]
+     }
+    },
+    "fehler": {
+     "mit_ball": {
+      "hoehe": -5.42,
+      "laenge": -1.06,
+      "breite": -1.79,
+      "schwerpunkt_x": -6.18,
+      "rollenabstand_m": 3.71,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.177,
+      "linienabstaende": [
+       -1.15,
+       -0.11
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": 10.86,
+      "laenge": 3.75,
+      "breite": 6.33,
+      "schwerpunkt_x": 11.68,
+      "rollenabstand_m": 2.52,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.143,
+      "linienabstaende": [
+       0.15,
+       0.06
+      ]
+     }
+    },
+    "ci": {
+     "mit_ball": {
+      "hoehe": [
+       22.7,
+       43.98
+      ],
+      "laenge": [
+       16.06,
+       21.47
+      ],
+      "breite": [
+       25.21,
+       31.41
+      ],
+      "schwerpunkt_x": [
+       30.35,
+       55.38
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       16.77,
+       35.48
+      ],
+      "laenge": [
+       15.68,
+       21.37
+      ],
+      "breite": [
+       23.85,
+       32.76
+      ],
+      "schwerpunkt_x": [
+       23.75,
+       43.64
+      ]
+     }
+    },
+    "ci_gt": {
+     "mit_ball": {
+      "hoehe": [
+       21.4,
+       51.25
+      ],
+      "laenge": [
+       18.42,
+       21.44
+      ],
+      "breite": [
+       27.88,
+       33.29
+      ],
+      "schwerpunkt_x": [
+       29.54,
+       62.72
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       10.01,
+       26.41
+      ],
+      "laenge": [
+       10.54,
+       20.17
+      ],
+      "breite": [
+       18.6,
+       28.69
+      ],
+      "schwerpunkt_x": [
+       16.63,
+       34.07
+      ]
+     }
+    },
+    "clips": 18,
+    "schichten": {
+     "mit_ball": {
+      "0": {
+       "bilder": 248,
+       "clips": 10,
+       "wert_hoehe": 11.57,
+       "hoehe": [
+        8.4,
+        13.95
+       ],
+       "wert_laenge": 13.57,
+       "laenge": [
+        11.92,
+        16.16
+       ],
+       "wert_breite": 24.32,
+       "breite": [
+        21.03,
+        29.19
+       ],
+       "wert_schwerpunkt_x": 17.27,
+       "schwerpunkt_x": [
+        14.77,
+        19.61
+       ]
+      },
+      "1": {
+       "bilder": 213,
+       "clips": 6,
+       "wert_hoehe": 36.67,
+       "hoehe": [
+        29.62,
+        40.95
+       ],
+       "wert_laenge": 21.14,
+       "laenge": [
+        18.8,
+        23.05
+       ],
+       "wert_breite": 31.66,
+       "breite": [
+        26.23,
+        34.75
+       ],
+       "wert_schwerpunkt_x": 46.99,
+       "schwerpunkt_x": [
+        39.05,
+        51.7
+       ]
+      },
+      "2": {
+       "bilder": 156,
+       "clips": 3,
+       "wert_hoehe": 62.38,
+       "hoehe": [
+        59.9,
+        75.29
+       ],
+       "wert_laenge": 23.94,
+       "laenge": [
+        20.99,
+        24.68
+       ],
+       "wert_breite": 30.33,
+       "breite": [
+        28.52,
+        39.71
+       ],
+       "wert_schwerpunkt_x": 76.19,
+       "schwerpunkt_x": [
+        72.12,
+        89.15
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 442,
+       "clips": 9,
+       "wert_hoehe": 11.92,
+       "hoehe": [
+        10.06,
+        14.16
+       ],
+       "wert_laenge": 14.62,
+       "laenge": [
+        11.68,
+        16.94
+       ],
+       "wert_breite": 26.13,
+       "breite": [
+        20.67,
+        30.44
+       ],
+       "wert_schwerpunkt_x": 17.99,
+       "schwerpunkt_x": [
+        15.28,
+        20.64
+       ]
+      },
+      "1": {
+       "bilder": 328,
+       "clips": 9,
+       "wert_hoehe": 39.78,
+       "hoehe": [
+        32.65,
+        42.42
+       ],
+       "wert_laenge": 23.67,
+       "laenge": [
+        21.88,
+        24.63
+       ],
+       "wert_breite": 33.57,
+       "breite": [
+        25.94,
+        36.02
+       ],
+       "wert_schwerpunkt_x": 48.8,
+       "schwerpunkt_x": [
+        43.32,
+        51.39
+       ]
+      },
+      "2": {
+       "bilder": 47,
+       "clips": 4,
+       "wert_hoehe": 70.8,
+       "hoehe": [
+        56.52,
+        73.02
+       ],
+       "wert_laenge": 23.13,
+       "laenge": [
+        18.65,
+        29.46
+       ],
+       "wert_breite": 27.1,
+       "breite": [
+        22.77,
+        37.3
+       ],
+       "wert_schwerpunkt_x": 82.95,
+       "schwerpunkt_x": [
+        71.92,
+        86.38
+       ]
+      }
+     }
+    },
+    "schichten_gt": {
+     "mit_ball": {
+      "0": {
+       "bilder": 234,
+       "clips": 9,
+       "wert_hoehe": 12.27,
+       "hoehe": [
+        7.92,
+        14.88
+       ],
+       "wert_laenge": 16.97,
+       "laenge": [
+        13.72,
+        19.64
+       ],
+       "wert_breite": 26.8,
+       "breite": [
+        21.28,
+        30.02
+       ],
+       "wert_schwerpunkt_x": 19.14,
+       "schwerpunkt_x": [
+        13.93,
+        22.25
+       ]
+      },
+      "1": {
+       "bilder": 213,
+       "clips": 7,
+       "wert_hoehe": 38.07,
+       "hoehe": [
+        28.97,
+        45.99
+       ],
+       "wert_laenge": 22.8,
+       "laenge": [
+        20.92,
+        24.46
+       ],
+       "wert_breite": 34.99,
+       "breite": [
+        29.97,
+        38.99
+       ],
+       "wert_schwerpunkt_x": 48.63,
+       "schwerpunkt_x": [
+        38.59,
+        56.33
+       ]
+      },
+      "2": {
+       "bilder": 248,
+       "clips": 2,
+       "wert_hoehe": 63.63,
+       "hoehe": null,
+       "wert_laenge": 20.09,
+       "laenge": null,
+       "wert_breite": 29.19,
+       "breite": null,
+       "wert_schwerpunkt_x": 76.39,
+       "schwerpunkt_x": null
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 920,
+       "clips": 9,
+       "wert_hoehe": 8.64,
+       "hoehe": [
+        5.8,
+        12.49
+       ],
+       "wert_laenge": 13.15,
+       "laenge": [
+        7.75,
+        18.67
+       ],
+       "wert_breite": 20.65,
+       "breite": [
+        16.11,
+        26.58
+       ],
+       "wert_schwerpunkt_x": 14.46,
+       "schwerpunkt_x": [
+        12.56,
+        17.64
+       ]
+      },
+      "1": {
+       "bilder": 127,
+       "clips": 7,
+       "wert_hoehe": 40.78,
+       "hoehe": [
+        32.41,
+        46.45
+       ],
+       "wert_laenge": 23.22,
+       "laenge": [
+        20.61,
+        26.15
+       ],
+       "wert_breite": 36.76,
+       "breite": [
+        26.09,
+        43.47
+       ],
+       "wert_schwerpunkt_x": 51.21,
+       "schwerpunkt_x": [
+        43.13,
+        56.86
+       ]
+      },
+      "2": {
+       "bilder": 61,
+       "clips": 3,
+       "wert_hoehe": 68.73,
+       "hoehe": [
+        53.92,
+        73.41
+       ],
+       "wert_laenge": 25.53,
+       "laenge": [
+        22.91,
+        32.71
+       ],
+       "wert_breite": 26.91,
+       "breite": [
+        21.3,
+        41.82
+       ],
+       "wert_schwerpunkt_x": 82.43,
+       "schwerpunkt_x": [
+        70.21,
+        86.5
+       ]
+      }
+     }
+    }
+   },
+   "B": {
+    "pipeline": {
+     "mit_ball": {
+      "bilder": 2295,
+      "bilder_sichtbar": 616,
+      "hoehe": 47.14,
+      "laenge": 20.64,
+      "breite": 33.99,
+      "schwerpunkt_x": 57.56,
+      "formation": "4-2-4",
+      "rollen": [
+       [
+        -2.2,
+        13.2
+       ],
+       [
+        -6.1,
+        -5.8
+       ],
+       [
+        6.5,
+        8.5
+       ],
+       [
+        6.4,
+        -2.7
+       ],
+       [
+        1.2,
+        3.1
+       ],
+       [
+        -8.5,
+        5.1
+       ],
+       [
+        7.8,
+        16.2
+       ],
+       [
+        5.5,
+        -12.9
+       ],
+       [
+        -3.8,
+        -22.7
+       ],
+       [
+        -4.5,
+        -11.3
+       ]
+      ],
+      "linien_x": [
+       -5.72,
+       -0.5,
+       6.55
+      ],
+      "linienabstaende": [
+       5.22,
+       7.05
+      ],
+      "zonen": [
+       0.0404,
+       0.1493,
+       0.0596,
+       0.0533,
+       0.1324,
+       0.1659,
+       0.1552,
+       0.2115,
+       0.0326
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 1847,
+      "bilder_sichtbar": 466,
+      "hoehe": 28.8,
+      "laenge": 19.8,
+      "breite": 28.27,
+      "schwerpunkt_x": 37.26,
+      "formation": "4-2-3-1",
+      "rollen": [
+       [
+        11.0,
+        -4.0
+       ],
+       [
+        3.9,
+        5.9
+       ],
+       [
+        0.2,
+        -14.5
+       ],
+       [
+        6.5,
+        13.7
+       ],
+       [
+        -4.8,
+        4.4
+       ],
+       [
+        -7.4,
+        -0.8
+       ],
+       [
+        4.8,
+        -7.7
+       ],
+       [
+        -4.7,
+        11.8
+       ],
+       [
+        0.3,
+        -0.7
+       ],
+       [
+        -6.2,
+        -10.0
+       ]
+      ],
+      "linien_x": [
+       -5.78,
+       2.3,
+       8.75
+      ],
+      "linienabstaende": [
+       8.08,
+       6.45
+      ],
+      "zonen": [
+       0.0516,
+       0.2158,
+       0.0664,
+       0.0728,
+       0.2066,
+       0.1218,
+       0.0544,
+       0.1684,
+       0.0422
+      ]
+     }
+    },
+    "gt": {
+     "mit_ball": {
+      "bilder": 2249,
+      "bilder_sichtbar": 803,
+      "hoehe": 52.62,
+      "laenge": 19.35,
+      "breite": 35.05,
+      "schwerpunkt_x": 63.04,
+      "formation": "2-3-5",
+      "rollen": [
+       [
+        5.6,
+        -2.9
+       ],
+       [
+        -6.7,
+        -8.6
+       ],
+       [
+        3.2,
+        2.5
+       ],
+       [
+        7.4,
+        22.2
+       ],
+       [
+        -0.9,
+        -12.3
+       ],
+       [
+        -9.4,
+        3.7
+       ],
+       [
+        6.4,
+        6.6
+       ],
+       [
+        -0.3,
+        0.0
+       ],
+       [
+        4.1,
+        -23.0
+       ],
+       [
+        -2.5,
+        12.1
+       ]
+      ],
+      "linien_x": [
+       -8.05,
+       -1.23,
+       5.34
+      ],
+      "linienabstaende": [
+       6.82,
+       6.57
+      ],
+      "zonen": [
+       0.0476,
+       0.1541,
+       0.0486,
+       0.0589,
+       0.1071,
+       0.1058,
+       0.1709,
+       0.2731,
+       0.0338
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 1608,
+      "bilder_sichtbar": 492,
+      "hoehe": 25.05,
+      "laenge": 17.17,
+      "breite": 27.44,
+      "schwerpunkt_x": 31.33,
+      "formation": "3-4-3",
+      "rollen": [
+       [
+        7.7,
+        -1.4
+       ],
+       [
+        -1.3,
+        0.9
+       ],
+       [
+        0.6,
+        6.7
+       ],
+       [
+        -5.4,
+        -8.5
+       ],
+       [
+        -2.4,
+        -4.2
+       ],
+       [
+        3.8,
+        13.6
+       ],
+       [
+        -4.5,
+        11.9
+       ],
+       [
+        -6.0,
+        4.0
+       ],
+       [
+        -0.1,
+        -14.6
+       ],
+       [
+        7.9,
+        -8.0
+       ]
+      ],
+      "linien_x": [
+       -5.3,
+       -0.8,
+       6.47
+      ],
+      "linienabstaende": [
+       4.5,
+       7.27
+      ],
+      "zonen": [
+       0.0489,
+       0.32,
+       0.0976,
+       0.0851,
+       0.1781,
+       0.1006,
+       0.0887,
+       0.0651,
+       0.0159
+      ]
+     }
+    },
+    "fehler": {
+     "mit_ball": {
+      "hoehe": -5.48,
+      "laenge": 1.29,
+      "breite": -1.06,
+      "schwerpunkt_x": -5.48,
+      "rollenabstand_m": 3.97,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.096,
+      "linienabstaende": [
+       -1.6,
+       0.48
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": 3.75,
+      "laenge": 2.63,
+      "breite": 0.83,
+      "schwerpunkt_x": 5.93,
+      "rollenabstand_m": 2.52,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.182,
+      "linienabstaende": [
+       3.58,
+       -0.82
+      ]
+     }
+    },
+    "ci": {
+     "mit_ball": {
+      "hoehe": [
+       31.82,
+       58.92
+      ],
+      "laenge": [
+       18.73,
+       22.89
+      ],
+      "breite": [
+       26.54,
+       42.5
+      ],
+      "schwerpunkt_x": [
+       42.32,
+       69.46
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       22.5,
+       37.76
+      ],
+      "laenge": [
+       17.7,
+       22.4
+      ],
+      "breite": [
+       25.43,
+       31.49
+      ],
+      "schwerpunkt_x": [
+       29.93,
+       47.95
+      ]
+     }
+    },
+    "ci_gt": {
+     "mit_ball": {
+      "hoehe": [
+       35.21,
+       64.45
+      ],
+      "laenge": [
+       16.8,
+       22.06
+      ],
+      "breite": [
+       25.59,
+       45.18
+      ],
+      "schwerpunkt_x": [
+       44.55,
+       75.29
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       20.68,
+       34.55
+      ],
+      "laenge": [
+       14.31,
+       23.86
+      ],
+      "breite": [
+       25.24,
+       33.79
+      ],
+      "schwerpunkt_x": [
+       25.89,
+       44.44
+      ]
+     }
+    },
+    "clips": 18,
+    "schichten": {
+     "mit_ball": {
+      "0": {
+       "bilder": 123,
+       "clips": 6,
+       "wert_hoehe": 9.76,
+       "hoehe": [
+        8.15,
+        12.31
+       ],
+       "wert_laenge": 20.52,
+       "laenge": [
+        16.72,
+        25.42
+       ],
+       "wert_breite": 29.46,
+       "breite": [
+        24.36,
+        36.68
+       ],
+       "wert_schwerpunkt_x": 19.22,
+       "schwerpunkt_x": [
+        16.39,
+        22.92
+       ]
+      },
+      "1": {
+       "bilder": 230,
+       "clips": 8,
+       "wert_hoehe": 35.2,
+       "hoehe": [
+        33.15,
+        37.21
+       ],
+       "wert_laenge": 22.57,
+       "laenge": [
+        20.82,
+        26.71
+       ],
+       "wert_breite": 44.47,
+       "breite": [
+        28.1,
+        55.19
+       ],
+       "wert_schwerpunkt_x": 46.05,
+       "schwerpunkt_x": [
+        44.04,
+        49.34
+       ]
+      },
+      "2": {
+       "bilder": 263,
+       "clips": 5,
+       "wert_hoehe": 75.07,
+       "hoehe": [
+        67.85,
+        79.09
+       ],
+       "wert_laenge": 19.01,
+       "laenge": [
+        15.95,
+        23.43
+       ],
+       "wert_breite": 26.94,
+       "breite": [
+        22.2,
+        35.86
+       ],
+       "wert_schwerpunkt_x": 85.55,
+       "schwerpunkt_x": [
+        81.05,
+        87.44
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 220,
+       "clips": 5,
+       "wert_hoehe": 17.37,
+       "hoehe": [
+        11.89,
+        20.54
+       ],
+       "wert_laenge": 17.41,
+       "laenge": [
+        16.16,
+        19.45
+       ],
+       "wert_breite": 25.78,
+       "breite": [
+        23.88,
+        31.77
+       ],
+       "wert_schwerpunkt_x": 23.53,
+       "schwerpunkt_x": [
+        20.16,
+        26.11
+       ]
+      },
+      "1": {
+       "bilder": 221,
+       "clips": 7,
+       "wert_hoehe": 35.25,
+       "hoehe": [
+        33.75,
+        45.67
+       ],
+       "wert_laenge": 21.77,
+       "laenge": [
+        18.39,
+        27.61
+       ],
+       "wert_breite": 30.85,
+       "breite": [
+        25.26,
+        33.95
+       ],
+       "wert_schwerpunkt_x": 45.6,
+       "schwerpunkt_x": [
+        44.11,
+        58.56
+       ]
+      },
+      "2": {
+       "bilder": 25,
+       "clips": 4,
+       "wert_hoehe": 72.47,
+       "hoehe": [
+        66.08,
+        81.09
+       ],
+       "wert_laenge": 23.42,
+       "laenge": [
+        17.23,
+        28.7
+       ],
+       "wert_breite": 27.45,
+       "breite": [
+        26.04,
+        30.15
+       ],
+       "wert_schwerpunkt_x": 84.35,
+       "schwerpunkt_x": [
+        80.38,
+        90.91
+       ]
+      }
+     }
+    },
+    "schichten_gt": {
+     "mit_ball": {
+      "0": {
+       "bilder": 112,
+       "clips": 3,
+       "wert_hoehe": 9.27,
+       "hoehe": [
+        8.27,
+        14.59
+       ],
+       "wert_laenge": 19.71,
+       "laenge": [
+        15.98,
+        23.54
+       ],
+       "wert_breite": 25.8,
+       "breite": [
+        20.86,
+        31.66
+       ],
+       "wert_schwerpunkt_x": 17.18,
+       "schwerpunkt_x": [
+        14.78,
+        22.23
+       ]
+      },
+      "1": {
+       "bilder": 280,
+       "clips": 6,
+       "wert_hoehe": 35.43,
+       "hoehe": [
+        31.0,
+        37.84
+       ],
+       "wert_laenge": 18.59,
+       "laenge": [
+        16.17,
+        22.9
+       ],
+       "wert_breite": 50.93,
+       "breite": [
+        29.52,
+        59.63
+       ],
+       "wert_schwerpunkt_x": 45.38,
+       "schwerpunkt_x": [
+        41.74,
+        47.59
+       ]
+      },
+      "2": {
+       "bilder": 411,
+       "clips": 4,
+       "wert_hoehe": 76.15,
+       "hoehe": [
+        74.64,
+        79.53
+       ],
+       "wert_laenge": 19.78,
+       "laenge": [
+        13.73,
+        26.09
+       ],
+       "wert_breite": 26.76,
+       "breite": [
+        19.38,
+        38.22
+       ],
+       "wert_schwerpunkt_x": 87.58,
+       "schwerpunkt_x": [
+        86.62,
+        88.65
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 316,
+       "clips": 3,
+       "wert_hoehe": 19.59,
+       "hoehe": [
+        14.92,
+        20.72
+       ],
+       "wert_laenge": 14.5,
+       "laenge": [
+        13.16,
+        20.86
+       ],
+       "wert_breite": 25.15,
+       "breite": [
+        24.55,
+        31.87
+       ],
+       "wert_schwerpunkt_x": 23.65,
+       "schwerpunkt_x": [
+        23.2,
+        23.75
+       ]
+      },
+      "1": {
+       "bilder": 166,
+       "clips": 5,
+       "wert_hoehe": 32.25,
+       "hoehe": [
+        29.54,
+        35.74
+       ],
+       "wert_laenge": 22.1,
+       "laenge": [
+        17.77,
+        28.14
+       ],
+       "wert_breite": 31.4,
+       "breite": [
+        25.87,
+        39.62
+       ],
+       "wert_schwerpunkt_x": 42.37,
+       "schwerpunkt_x": [
+        41.15,
+        50.3
+       ]
+      },
+      "2": {
+       "bilder": 10,
+       "clips": 1,
+       "wert_hoehe": 77.76,
+       "hoehe": null,
+       "wert_laenge": 19.66,
+       "laenge": null,
+       "wert_breite": 34.53,
+       "breite": null,
+       "wert_schwerpunkt_x": 90.69,
+       "schwerpunkt_x": null
+      }
+     }
+    }
+   }
+  },
+  "3": {
+   "A": {
+    "pipeline": {
+     "mit_ball": {
+      "bilder": 3222,
+      "bilder_sichtbar": 2051,
+      "hoehe": 34.39,
+      "laenge": 25.92,
+      "breite": 32.45,
+      "schwerpunkt_x": 46.16,
+      "formation": "2-3-3-2",
+      "rollen": [
+       [
+        4.3,
+        -13.3
+       ],
+       [
+        0.9,
+        3.5
+       ],
+       [
+        -5.6,
+        -15.1
+       ],
+       [
+        4.2,
+        13.3
+       ],
+       [
+        -1.4,
+        -3.5
+       ],
+       [
+        10.8,
+        8.4
+       ],
+       [
+        -5.2,
+        12.2
+       ],
+       [
+        -10.5,
+        -5.7
+       ],
+       [
+        11.6,
+        -4.8
+       ],
+       [
+        -8.4,
+        4.1
+       ]
+      ],
+      "linien_x": [
+       -7.43,
+       2.0,
+       11.2
+      ],
+      "linienabstaende": [
+       9.43,
+       9.2
+      ],
+      "zonen": [
+       0.0713,
+       0.2156,
+       0.0685,
+       0.0682,
+       0.1967,
+       0.1896,
+       0.0189,
+       0.1172,
+       0.0541
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 1703,
+      "bilder_sichtbar": 1147,
+      "hoehe": 33.91,
+      "laenge": 25.22,
+      "breite": 33.14,
+      "schwerpunkt_x": 45.07,
+      "formation": "3-3-3-1",
+      "rollen": [
+       [
+        -8.7,
+        -6.6
+       ],
+       [
+        -5.6,
+        13.0
+       ],
+       [
+        12.8,
+        3.9
+       ],
+       [
+        6.6,
+        -3.2
+       ],
+       [
+        8.2,
+        -12.6
+       ],
+       [
+        -8.6,
+        3.6
+       ],
+       [
+        -3.2,
+        -14.6
+       ],
+       [
+        -2.6,
+        -2.7
+       ],
+       [
+        4.7,
+        15.2
+       ],
+       [
+        1.1,
+        5.4
+       ]
+      ],
+      "linien_x": [
+       -8.65,
+       -2.57,
+       8.08
+      ],
+      "linienabstaende": [
+       6.08,
+       10.65
+      ],
+      "zonen": [
+       0.0949,
+       0.2023,
+       0.0695,
+       0.0991,
+       0.1911,
+       0.1232,
+       0.0115,
+       0.1656,
+       0.0429
+      ]
+     }
+    },
+    "gt": {
+     "mit_ball": {
+      "bilder": 2998,
+      "bilder_sichtbar": 2072,
+      "hoehe": 41.06,
+      "laenge": 23.61,
+      "breite": 35.32,
+      "schwerpunkt_x": 52.2,
+      "formation": "3-2-2-3",
+      "rollen": [
+       [
+        -6.8,
+        -12.7
+       ],
+       [
+        6.9,
+        17.5
+       ],
+       [
+        -8.7,
+        4.5
+       ],
+       [
+        9.7,
+        -4.6
+       ],
+       [
+        3.5,
+        -16.1
+       ],
+       [
+        -8.8,
+        -4.5
+       ],
+       [
+        0.8,
+        -4.9
+       ],
+       [
+        -0.6,
+        1.8
+       ],
+       [
+        -2.7,
+        14.8
+       ],
+       [
+        7.9,
+        6.9
+       ]
+      ],
+      "linien_x": [
+       -8.1,
+       0.25,
+       8.17
+      ],
+      "linienabstaende": [
+       8.35,
+       7.92
+      ],
+      "zonen": [
+       0.0553,
+       0.19,
+       0.0436,
+       0.0812,
+       0.2077,
+       0.17,
+       0.033,
+       0.1686,
+       0.0506
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 1907,
+      "bilder_sichtbar": 1294,
+      "hoehe": 29.23,
+      "laenge": 22.95,
+      "breite": 33.07,
+      "schwerpunkt_x": 39.33,
+      "formation": "2-3-4-1",
+      "rollen": [
+       [
+        -8.6,
+        5.2
+       ],
+       [
+        4.0,
+        -5.5
+       ],
+       [
+        6.1,
+        5.5
+       ],
+       [
+        -5.3,
+        13.2
+       ],
+       [
+        4.4,
+        14.8
+       ],
+       [
+        6.2,
+        -17.1
+       ],
+       [
+        -8.4,
+        -6.5
+       ],
+       [
+        12.7,
+        -1.3
+       ],
+       [
+        -5.5,
+        -14.4
+       ],
+       [
+        -2.0,
+        0.1
+       ]
+      ],
+      "linien_x": [
+       -5.96,
+       5.17,
+       12.7
+      ],
+      "linienabstaende": [
+       11.13,
+       7.52
+      ],
+      "zonen": [
+       0.1198,
+       0.2058,
+       0.0761,
+       0.1045,
+       0.2001,
+       0.1648,
+       0.0193,
+       0.0836,
+       0.0259
+      ]
+     }
+    },
+    "fehler": {
+     "mit_ball": {
+      "hoehe": -6.67,
+      "laenge": 2.31,
+      "breite": -2.87,
+      "schwerpunkt_x": -6.04,
+      "rollenabstand_m": 2.68,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.09,
+      "linienabstaende": [
+       1.08,
+       1.28
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": 4.68,
+      "laenge": 2.27,
+      "breite": 0.07,
+      "schwerpunkt_x": 5.74,
+      "rollenabstand_m": 2.65,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.099,
+      "linienabstaende": [
+       -5.05,
+       3.13
+      ]
+     }
+    },
+    "ci": {
+     "mit_ball": {
+      "hoehe": [
+       26.42,
+       42.51
+      ],
+      "laenge": [
+       24.38,
+       27.4
+      ],
+      "breite": [
+       30.69,
+       34.19
+      ],
+      "schwerpunkt_x": [
+       37.63,
+       54.75
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       26.63,
+       43.3
+      ],
+      "laenge": [
+       23.64,
+       27.16
+      ],
+      "breite": [
+       32.09,
+       34.3
+      ],
+      "schwerpunkt_x": [
+       37.2,
+       55.26
+      ]
+     }
+    },
+    "ci_gt": {
+     "mit_ball": {
+      "hoehe": [
+       30.84,
+       49.98
+      ],
+      "laenge": [
+       21.97,
+       25.09
+      ],
+      "breite": [
+       32.98,
+       37.4
+      ],
+      "schwerpunkt_x": [
+       41.35,
+       61.63
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       24.54,
+       35.4
+      ],
+      "laenge": [
+       21.61,
+       24.46
+      ],
+      "breite": [
+       31.07,
+       34.88
+      ],
+      "schwerpunkt_x": [
+       34.03,
+       46.39
+      ]
+     }
+    },
+    "clips": 21,
+    "schichten": {
+     "mit_ball": {
+      "0": {
+       "bilder": 665,
+       "clips": 12,
+       "wert_hoehe": 11.35,
+       "hoehe": [
+        9.0,
+        14.89
+       ],
+       "wert_laenge": 21.17,
+       "laenge": [
+        19.07,
+        23.58
+       ],
+       "wert_breite": 27.99,
+       "breite": [
+        26.48,
+        30.2
+       ],
+       "wert_schwerpunkt_x": 20.64,
+       "schwerpunkt_x": [
+        17.87,
+        25.13
+       ]
+      },
+      "1": {
+       "bilder": 976,
+       "clips": 17,
+       "wert_hoehe": 36.65,
+       "hoehe": [
+        33.42,
+        39.05
+       ],
+       "wert_laenge": 29.75,
+       "laenge": [
+        28.94,
+        30.75
+       ],
+       "wert_breite": 35.22,
+       "breite": [
+        33.34,
+        36.74
+       ],
+       "wert_schwerpunkt_x": 50.19,
+       "schwerpunkt_x": [
+        46.44,
+        52.93
+       ]
+      },
+      "2": {
+       "bilder": 410,
+       "clips": 6,
+       "wert_hoehe": 66.38,
+       "hoehe": [
+        59.64,
+        72.24
+       ],
+       "wert_laenge": 24.5,
+       "laenge": [
+        22.15,
+        27.42
+       ],
+       "wert_breite": 33.08,
+       "breite": [
+        29.51,
+        36.39
+       ],
+       "wert_schwerpunkt_x": 77.95,
+       "schwerpunkt_x": [
+        72.59,
+        83.11
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 434,
+       "clips": 11,
+       "wert_hoehe": 15.91,
+       "hoehe": [
+        12.48,
+        18.56
+       ],
+       "wert_laenge": 19.97,
+       "laenge": [
+        18.6,
+        21.65
+       ],
+       "wert_breite": 32.43,
+       "breite": [
+        30.38,
+        34.08
+       ],
+       "wert_schwerpunkt_x": 24.13,
+       "schwerpunkt_x": [
+        20.53,
+        26.99
+       ]
+      },
+      "1": {
+       "bilder": 525,
+       "clips": 16,
+       "wert_hoehe": 35.65,
+       "hoehe": [
+        31.34,
+        39.93
+       ],
+       "wert_laenge": 29.99,
+       "laenge": [
+        28.42,
+        31.84
+       ],
+       "wert_breite": 34.92,
+       "breite": [
+        33.24,
+        36.81
+       ],
+       "wert_schwerpunkt_x": 48.69,
+       "schwerpunkt_x": [
+        44.23,
+        53.25
+       ]
+      },
+      "2": {
+       "bilder": 188,
+       "clips": 7,
+       "wert_hoehe": 70.6,
+       "hoehe": [
+        64.18,
+        74.01
+       ],
+       "wert_laenge": 24.0,
+       "laenge": [
+        21.69,
+        27.31
+       ],
+       "wert_breite": 29.79,
+       "breite": [
+        25.29,
+        31.81
+       ],
+       "wert_schwerpunkt_x": 83.31,
+       "schwerpunkt_x": [
+        79.22,
+        86.13
+       ]
+      }
+     }
+    },
+    "schichten_gt": {
+     "mit_ball": {
+      "0": {
+       "bilder": 554,
+       "clips": 10,
+       "wert_hoehe": 14.24,
+       "hoehe": [
+        10.85,
+        16.47
+       ],
+       "wert_laenge": 18.75,
+       "laenge": [
+        15.79,
+        21.24
+       ],
+       "wert_breite": 29.2,
+       "breite": [
+        26.42,
+        31.17
+       ],
+       "wert_schwerpunkt_x": 22.16,
+       "schwerpunkt_x": [
+        18.17,
+        24.75
+       ]
+      },
+      "1": {
+       "bilder": 972,
+       "clips": 15,
+       "wert_hoehe": 38.47,
+       "hoehe": [
+        34.76,
+        41.18
+       ],
+       "wert_laenge": 26.77,
+       "laenge": [
+        25.29,
+        28.36
+       ],
+       "wert_breite": 38.18,
+       "breite": [
+        34.84,
+        41.31
+       ],
+       "wert_schwerpunkt_x": 51.33,
+       "schwerpunkt_x": [
+        47.36,
+        54.44
+       ]
+      },
+      "2": {
+       "bilder": 546,
+       "clips": 5,
+       "wert_hoehe": 72.9,
+       "hoehe": [
+        67.88,
+        82.49
+       ],
+       "wert_laenge": 22.91,
+       "laenge": [
+        19.76,
+        24.14
+       ],
+       "wert_breite": 36.45,
+       "breite": [
+        32.99,
+        37.49
+       ],
+       "wert_schwerpunkt_x": 84.24,
+       "schwerpunkt_x": [
+        80.3,
+        91.44
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 547,
+       "clips": 9,
+       "wert_hoehe": 16.26,
+       "hoehe": [
+        13.04,
+        19.2
+       ],
+       "wert_laenge": 18.37,
+       "laenge": [
+        17.06,
+        19.48
+       ],
+       "wert_breite": 31.57,
+       "breite": [
+        29.38,
+        33.41
+       ],
+       "wert_schwerpunkt_x": 23.52,
+       "schwerpunkt_x": [
+        19.93,
+        26.71
+       ]
+      },
+      "1": {
+       "bilder": 663,
+       "clips": 15,
+       "wert_hoehe": 35.2,
+       "hoehe": [
+        31.73,
+        38.96
+       ],
+       "wert_laenge": 26.5,
+       "laenge": [
+        24.84,
+        28.6
+       ],
+       "wert_breite": 35.3,
+       "breite": [
+        32.01,
+        38.21
+       ],
+       "wert_schwerpunkt_x": 47.05,
+       "schwerpunkt_x": [
+        43.51,
+        51.07
+       ]
+      },
+      "2": {
+       "bilder": 84,
+       "clips": 5,
+       "wert_hoehe": 66.47,
+       "hoehe": [
+        61.43,
+        72.2
+       ],
+       "wert_laenge": 24.65,
+       "laenge": [
+        19.84,
+        27.92
+       ],
+       "wert_breite": 25.27,
+       "breite": [
+        20.5,
+        29.63
+       ],
+       "wert_schwerpunkt_x": 81.38,
+       "schwerpunkt_x": [
+        75.41,
+        86.01
+       ]
+      }
+     }
+    }
+   },
+   "B": {
+    "pipeline": {
+     "mit_ball": {
+      "bilder": 1702,
+      "bilder_sichtbar": 998,
+      "hoehe": 33.95,
+      "laenge": 23.56,
+      "breite": 34.39,
+      "schwerpunkt_x": 44.75,
+      "formation": "3-3-4",
+      "rollen": [
+       [
+        5.4,
+        -7.7
+       ],
+       [
+        -1.6,
+        17.9
+       ],
+       [
+        -1.5,
+        3.6
+       ],
+       [
+        -2.7,
+        -3.3
+       ],
+       [
+        9.1,
+        -0.3
+       ],
+       [
+        9.6,
+        9.9
+       ],
+       [
+        -5.7,
+        -15.6
+       ],
+       [
+        -8.5,
+        10.3
+       ],
+       [
+        7.0,
+        -15.8
+       ],
+       [
+        -9.9,
+        -2.4
+       ]
+      ],
+      "linien_x": [
+       -8.03,
+       -1.93,
+       7.78
+      ],
+      "linienabstaende": [
+       6.1,
+       9.71
+      ],
+      "zonen": [
+       0.0676,
+       0.2089,
+       0.0233,
+       0.1568,
+       0.1877,
+       0.1117,
+       0.061,
+       0.1213,
+       0.0618
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 3199,
+      "bilder_sichtbar": 1609,
+      "hoehe": 30.47,
+      "laenge": 24.04,
+      "breite": 33.09,
+      "schwerpunkt_x": 41.48,
+      "formation": "4-4-2",
+      "rollen": [
+       [
+        2.9,
+        16.2
+       ],
+       [
+        -9.0,
+        -3.8
+       ],
+       [
+        2.3,
+        -6.3
+       ],
+       [
+        -7.7,
+        4.1
+       ],
+       [
+        5.5,
+        -13.6
+       ],
+       [
+        11.0,
+        -2.6
+       ],
+       [
+        0.7,
+        2.1
+       ],
+       [
+        -7.8,
+        13.8
+       ],
+       [
+        -6.6,
+        -13.4
+       ],
+       [
+        9.1,
+        7.7
+       ]
+      ],
+      "linien_x": [
+       -7.78,
+       2.85,
+       10.05
+      ],
+      "linienabstaende": [
+       10.62,
+       7.2
+      ],
+      "zonen": [
+       0.0801,
+       0.1772,
+       0.0525,
+       0.1806,
+       0.2103,
+       0.0649,
+       0.0548,
+       0.1417,
+       0.0378
+      ]
+     }
+    },
+    "gt": {
+     "mit_ball": {
+      "bilder": 1907,
+      "bilder_sichtbar": 1216,
+      "hoehe": 38.29,
+      "laenge": 24.6,
+      "breite": 38.35,
+      "schwerpunkt_x": 50.2,
+      "formation": "2-1-4-3",
+      "rollen": [
+       [
+        -0.2,
+        -19.2
+       ],
+       [
+        1.1,
+        6.1
+       ],
+       [
+        -11.4,
+        -7.1
+       ],
+       [
+        -2.1,
+        20.5
+       ],
+       [
+        9.1,
+        -10.7
+       ],
+       [
+        8.0,
+        -0.6
+       ],
+       [
+        -5.3,
+        -0.3
+       ],
+       [
+        9.2,
+        10.7
+       ],
+       [
+        0.0,
+        -8.4
+       ],
+       [
+        -10.1,
+        9.1
+       ]
+      ],
+      "linien_x": [
+       -8.93,
+       -0.3,
+       8.77
+      ],
+      "linienabstaende": [
+       8.63,
+       9.07
+      ],
+      "zonen": [
+       0.0609,
+       0.1217,
+       0.0373,
+       0.1714,
+       0.2074,
+       0.1149,
+       0.0649,
+       0.1371,
+       0.0844
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 2982,
+      "bilder_sichtbar": 1909,
+      "hoehe": 27.93,
+      "laenge": 22.7,
+      "breite": 30.34,
+      "schwerpunkt_x": 37.9,
+      "formation": "2-3-4-1",
+      "rollen": [
+       [
+        -7.9,
+        6.2
+       ],
+       [
+        3.1,
+        -5.0
+       ],
+       [
+        7.3,
+        10.1
+       ],
+       [
+        -9.2,
+        -4.6
+       ],
+       [
+        -3.5,
+        0.6
+       ],
+       [
+        -4.5,
+        -13.0
+       ],
+       [
+        12.2,
+        -1.4
+       ],
+       [
+        5.5,
+        -12.5
+       ],
+       [
+        2.5,
+        4.3
+       ],
+       [
+        -4.5,
+        16.5
+       ]
+      ],
+      "linien_x": [
+       -5.92,
+       4.6,
+       12.2
+      ],
+      "linienabstaende": [
+       10.52,
+       7.6
+      ],
+      "zonen": [
+       0.0548,
+       0.2621,
+       0.0786,
+       0.1537,
+       0.1877,
+       0.0564,
+       0.0397,
+       0.1244,
+       0.0426
+      ]
+     }
+    },
+    "fehler": {
+     "mit_ball": {
+      "hoehe": -4.34,
+      "laenge": -1.04,
+      "breite": -3.96,
+      "schwerpunkt_x": -5.45,
+      "rollenabstand_m": 3.67,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.094,
+      "linienabstaende": [
+       -2.53,
+       0.64
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": 2.54,
+      "laenge": 1.34,
+      "breite": 2.75,
+      "schwerpunkt_x": 3.58,
+      "rollenabstand_m": 3.3,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.116,
+      "linienabstaende": [
+       0.1,
+       -0.4
+      ]
+     }
+    },
+    "ci": {
+     "mit_ball": {
+      "hoehe": [
+       27.19,
+       42.11
+      ],
+      "laenge": [
+       21.89,
+       25.44
+      ],
+      "breite": [
+       30.68,
+       38.36
+      ],
+      "schwerpunkt_x": [
+       37.21,
+       53.73
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       25.75,
+       36.15
+      ],
+      "laenge": [
+       21.65,
+       26.49
+      ],
+      "breite": [
+       31.07,
+       35.63
+      ],
+      "schwerpunkt_x": [
+       35.72,
+       48.34
+      ]
+     }
+    },
+    "ci_gt": {
+     "mit_ball": {
+      "hoehe": [
+       32.2,
+       44.61
+      ],
+      "laenge": [
+       22.32,
+       26.74
+      ],
+      "breite": [
+       34.43,
+       42.32
+      ],
+      "schwerpunkt_x": [
+       43.21,
+       57.23
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       21.6,
+       35.99
+      ],
+      "laenge": [
+       21.14,
+       24.39
+      ],
+      "breite": [
+       27.3,
+       33.92
+      ],
+      "schwerpunkt_x": [
+       30.59,
+       46.93
+      ]
+     }
+    },
+    "clips": 21,
+    "schichten": {
+     "mit_ball": {
+      "0": {
+       "bilder": 323,
+       "clips": 7,
+       "wert_hoehe": 16.41,
+       "hoehe": [
+        10.47,
+        23.13
+       ],
+       "wert_laenge": 18.59,
+       "laenge": [
+        15.98,
+        20.27
+       ],
+       "wert_breite": 26.06,
+       "breite": [
+        21.36,
+        30.88
+       ],
+       "wert_schwerpunkt_x": 23.28,
+       "schwerpunkt_x": [
+        17.61,
+        29.04
+       ]
+      },
+      "1": {
+       "bilder": 498,
+       "clips": 16,
+       "wert_hoehe": 34.71,
+       "hoehe": [
+        32.13,
+        37.67
+       ],
+       "wert_laenge": 27.46,
+       "laenge": [
+        24.79,
+        30.61
+       ],
+       "wert_breite": 37.47,
+       "breite": [
+        33.5,
+        42.35
+       ],
+       "wert_schwerpunkt_x": 47.72,
+       "schwerpunkt_x": [
+        44.46,
+        51.76
+       ]
+      },
+      "2": {
+       "bilder": 177,
+       "clips": 6,
+       "wert_hoehe": 63.84,
+       "hoehe": [
+        60.78,
+        66.66
+       ],
+       "wert_laenge": 21.63,
+       "laenge": [
+        18.79,
+        24.28
+       ],
+       "wert_breite": 40.94,
+       "breite": [
+        38.25,
+        43.92
+       ],
+       "wert_schwerpunkt_x": 75.58,
+       "schwerpunkt_x": [
+        71.61,
+        80.47
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 519,
+       "clips": 8,
+       "wert_hoehe": 16.62,
+       "hoehe": [
+        13.66,
+        21.52
+       ],
+       "wert_laenge": 17.77,
+       "laenge": [
+        15.21,
+        21.49
+       ],
+       "wert_breite": 30.44,
+       "breite": [
+        28.29,
+        32.18
+       ],
+       "wert_schwerpunkt_x": 24.15,
+       "schwerpunkt_x": [
+        20.92,
+        29.42
+       ]
+      },
+      "1": {
+       "bilder": 950,
+       "clips": 17,
+       "wert_hoehe": 33.16,
+       "hoehe": [
+        31.5,
+        35.15
+       ],
+       "wert_laenge": 27.55,
+       "laenge": [
+        25.83,
+        29.46
+       ],
+       "wert_breite": 34.01,
+       "breite": [
+        31.5,
+        37.35
+       ],
+       "wert_schwerpunkt_x": 45.76,
+       "schwerpunkt_x": [
+        43.55,
+        48.73
+       ]
+      },
+      "2": {
+       "bilder": 140,
+       "clips": 10,
+       "wert_hoehe": 63.57,
+       "hoehe": [
+        59.16,
+        68.87
+       ],
+       "wert_laenge": 23.39,
+       "laenge": [
+        18.92,
+        27.51
+       ],
+       "wert_breite": 36.62,
+       "breite": [
+        29.91,
+        41.61
+       ],
+       "wert_schwerpunkt_x": 76.72,
+       "schwerpunkt_x": [
+        73.19,
+        80.59
+       ]
+      }
+     }
+    },
+    "schichten_gt": {
+     "mit_ball": {
+      "0": {
+       "bilder": 297,
+       "clips": 6,
+       "wert_hoehe": 20.49,
+       "hoehe": [
+        17.14,
+        24.14
+       ],
+       "wert_laenge": 18.63,
+       "laenge": [
+        16.56,
+        20.53
+       ],
+       "wert_breite": 29.17,
+       "breite": [
+        25.88,
+        30.94
+       ],
+       "wert_schwerpunkt_x": 27.55,
+       "schwerpunkt_x": [
+        24.72,
+        30.37
+       ]
+      },
+      "1": {
+       "bilder": 694,
+       "clips": 16,
+       "wert_hoehe": 37.53,
+       "hoehe": [
+        34.31,
+        41.56
+       ],
+       "wert_laenge": 28.33,
+       "laenge": [
+        25.64,
+        30.72
+       ],
+       "wert_breite": 41.3,
+       "breite": [
+        35.13,
+        47.03
+       ],
+       "wert_schwerpunkt_x": 51.53,
+       "schwerpunkt_x": [
+        47.85,
+        55.33
+       ]
+      },
+      "2": {
+       "bilder": 225,
+       "clips": 7,
+       "wert_hoehe": 64.13,
+       "hoehe": [
+        61.05,
+        66.24
+       ],
+       "wert_laenge": 20.95,
+       "laenge": [
+        18.76,
+        22.24
+       ],
+       "wert_breite": 41.39,
+       "breite": [
+        39.72,
+        43.41
+       ],
+       "wert_schwerpunkt_x": 75.98,
+       "schwerpunkt_x": [
+        71.18,
+        79.52
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 791,
+       "clips": 6,
+       "wert_hoehe": 12.73,
+       "hoehe": [
+        8.12,
+        16.99
+       ],
+       "wert_laenge": 18.72,
+       "laenge": [
+        15.09,
+        20.43
+       ],
+       "wert_breite": 23.07,
+       "breite": [
+        19.25,
+        25.9
+       ],
+       "wert_schwerpunkt_x": 20.45,
+       "schwerpunkt_x": [
+        15.29,
+        24.8
+       ]
+      },
+      "1": {
+       "bilder": 917,
+       "clips": 14,
+       "wert_hoehe": 33.61,
+       "hoehe": [
+        30.99,
+        37.36
+       ],
+       "wert_laenge": 25.73,
+       "laenge": [
+        23.96,
+        27.55
+       ],
+       "wert_breite": 34.72,
+       "breite": [
+        32.23,
+        36.7
+       ],
+       "wert_schwerpunkt_x": 44.66,
+       "schwerpunkt_x": [
+        41.88,
+        48.6
+       ]
+      },
+      "2": {
+       "bilder": 201,
+       "clips": 5,
+       "wert_hoehe": 61.83,
+       "hoehe": [
+        60.53,
+        64.02
+       ],
+       "wert_laenge": 24.5,
+       "laenge": [
+        19.76,
+        27.87
+       ],
+       "wert_breite": 39.0,
+       "breite": [
+        35.86,
+        43.23
+       ],
+       "wert_schwerpunkt_x": 75.72,
+       "schwerpunkt_x": [
+        73.23,
+        77.87
+       ]
+      }
+     }
+    }
+   }
+  },
+  "5": {
+   "A": {
+    "pipeline": {
+     "mit_ball": {
+      "bilder": 2551,
+      "bilder_sichtbar": 1437,
+      "hoehe": 43.87,
+      "laenge": 24.81,
+      "breite": 37.29,
+      "schwerpunkt_x": 56.57,
+      "formation": "2-3-2-3",
+      "rollen": [
+       [
+        6.9,
+        -9.3
+       ],
+       [
+        0.1,
+        -1.0
+       ],
+       [
+        -5.1,
+        17.9
+       ],
+       [
+        -11.8,
+        -7.1
+       ],
+       [
+        8.2,
+        15.6
+       ],
+       [
+        2.6,
+        6.0
+       ],
+       [
+        -1.9,
+        -18.1
+       ],
+       [
+        -8.8,
+        4.3
+       ],
+       [
+        9.7,
+        1.3
+       ],
+       [
+        -2.3,
+        -8.1
+       ]
+      ],
+      "linien_x": [
+       -10.3,
+       -1.32,
+       8.27
+      ],
+      "linienabstaende": [
+       8.98,
+       9.59
+      ],
+      "zonen": [
+       0.0735,
+       0.102,
+       0.0326,
+       0.1835,
+       0.2105,
+       0.0925,
+       0.0781,
+       0.183,
+       0.0443
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 1809,
+      "bilder_sichtbar": 987,
+      "hoehe": 40.78,
+      "laenge": 26.6,
+      "breite": 34.47,
+      "schwerpunkt_x": 53.34,
+      "formation": "4-2-2-2",
+      "rollen": [
+       [
+        6.1,
+        -13.4
+       ],
+       [
+        -5.2,
+        14.4
+       ],
+       [
+        0.8,
+        -6.7
+       ],
+       [
+        9.6,
+        16.2
+       ],
+       [
+        11.5,
+        -3.9
+       ],
+       [
+        -7.1,
+        -14.6
+       ],
+       [
+        -10.1,
+        5.9
+       ],
+       [
+        6.0,
+        4.7
+       ],
+       [
+        -9.4,
+        -4.2
+       ],
+       [
+        -1.0,
+        2.3
+       ]
+      ],
+      "linien_x": [
+       -7.95,
+       -0.1,
+       8.3
+      ],
+      "linienabstaende": [
+       7.85,
+       8.4
+      ],
+      "zonen": [
+       0.0456,
+       0.0815,
+       0.0322,
+       0.1813,
+       0.2865,
+       0.098,
+       0.0309,
+       0.1788,
+       0.0651
+      ]
+     }
+    },
+    "gt": {
+     "mit_ball": {
+      "bilder": 2222,
+      "bilder_sichtbar": 924,
+      "hoehe": 45.31,
+      "laenge": 23.7,
+      "breite": 37.36,
+      "schwerpunkt_x": 57.13,
+      "formation": "3-3-4",
+      "rollen": [
+       [
+        -8.3,
+        2.7
+       ],
+       [
+        -1.0,
+        -0.3
+       ],
+       [
+        -10.3,
+        -8.1
+       ],
+       [
+        -5.5,
+        16.3
+       ],
+       [
+        6.6,
+        -9.2
+       ],
+       [
+        -1.4,
+        -8.6
+       ],
+       [
+        8.4,
+        -1.0
+       ],
+       [
+        5.4,
+        7.5
+       ],
+       [
+        -3.4,
+        -19.4
+       ],
+       [
+        8.0,
+        18.3
+       ]
+      ],
+      "linien_x": [
+       -9.3,
+       -2.83,
+       7.1
+      ],
+      "linienabstaende": [
+       6.48,
+       9.93
+      ],
+      "zonen": [
+       0.0767,
+       0.0773,
+       0.036,
+       0.1528,
+       0.2298,
+       0.0997,
+       0.0497,
+       0.2227,
+       0.0554
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 1700,
+      "bilder_sichtbar": 728,
+      "hoehe": 42.83,
+      "laenge": 25.14,
+      "breite": 33.5,
+      "schwerpunkt_x": 55.11,
+      "formation": "4-2-4",
+      "rollen": [
+       [
+        -6.2,
+        15.2
+       ],
+       [
+        10.5,
+        -3.9
+       ],
+       [
+        0.9,
+        0.9
+       ],
+       [
+        0.7,
+        -7.4
+       ],
+       [
+        8.1,
+        15.7
+       ],
+       [
+        5.9,
+        -14.3
+       ],
+       [
+        7.2,
+        5.4
+       ],
+       [
+        -7.9,
+        -3.7
+       ],
+       [
+        -9.6,
+        4.8
+       ],
+       [
+        -7.9,
+        -14.1
+       ]
+      ],
+      "linien_x": [
+       -7.9,
+       0.8,
+       7.92
+      ],
+      "linienabstaende": [
+       8.7,
+       7.12
+      ],
+      "zonen": [
+       0.0224,
+       0.0822,
+       0.0243,
+       0.2226,
+       0.249,
+       0.0711,
+       0.0659,
+       0.1858,
+       0.0767
+      ]
+     }
+    },
+    "fehler": {
+     "mit_ball": {
+      "hoehe": -1.44,
+      "laenge": 1.11,
+      "breite": -0.07,
+      "schwerpunkt_x": -0.56,
+      "rollenabstand_m": 1.83,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.084,
+      "linienabstaende": [
+       2.5,
+       -0.34
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": -2.05,
+      "laenge": 1.46,
+      "breite": 0.97,
+      "schwerpunkt_x": -1.77,
+      "rollenabstand_m": 1.3,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.096,
+      "linienabstaende": [
+       -0.85,
+       1.28
+      ]
+     }
+    },
+    "ci": {
+     "mit_ball": {
+      "hoehe": [
+       35.82,
+       50.75
+      ],
+      "laenge": [
+       22.85,
+       27.14
+      ],
+      "breite": [
+       34.78,
+       39.28
+      ],
+      "schwerpunkt_x": [
+       49.2,
+       63.19
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       35.15,
+       46.71
+      ],
+      "laenge": [
+       24.87,
+       28.03
+      ],
+      "breite": [
+       32.28,
+       36.66
+      ],
+      "schwerpunkt_x": [
+       47.36,
+       59.47
+      ]
+     }
+    },
+    "ci_gt": {
+     "mit_ball": {
+      "hoehe": [
+       37.55,
+       51.37
+      ],
+      "laenge": [
+       20.95,
+       27.09
+      ],
+      "breite": [
+       35.52,
+       39.28
+      ],
+      "schwerpunkt_x": [
+       49.72,
+       63.63
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       36.96,
+       49.31
+      ],
+      "laenge": [
+       22.67,
+       27.06
+      ],
+      "breite": [
+       30.7,
+       36.29
+      ],
+      "schwerpunkt_x": [
+       48.76,
+       61.69
+      ]
+     }
+    },
+    "clips": 19,
+    "schichten": {
+     "mit_ball": {
+      "0": {
+       "bilder": 190,
+       "clips": 7,
+       "wert_hoehe": 9.2,
+       "hoehe": [
+        7.01,
+        11.54
+       ],
+       "wert_laenge": 25.57,
+       "laenge": [
+        20.42,
+        32.57
+       ],
+       "wert_breite": 30.12,
+       "breite": [
+        24.14,
+        37.72
+       ],
+       "wert_schwerpunkt_x": 22.05,
+       "schwerpunkt_x": [
+        18.79,
+        28.17
+       ]
+      },
+      "1": {
+       "bilder": 791,
+       "clips": 13,
+       "wert_hoehe": 38.27,
+       "hoehe": [
+        32.59,
+        42.05
+       ],
+       "wert_laenge": 26.94,
+       "laenge": [
+        23.89,
+        30.51
+       ],
+       "wert_breite": 40.16,
+       "breite": [
+        37.38,
+        42.43
+       ],
+       "wert_schwerpunkt_x": 51.8,
+       "schwerpunkt_x": [
+        47.74,
+        54.48
+       ]
+      },
+      "2": {
+       "bilder": 456,
+       "clips": 13,
+       "wert_hoehe": 68.03,
+       "hoehe": [
+        64.84,
+        70.15
+       ],
+       "wert_laenge": 20.81,
+       "laenge": [
+        19.79,
+        21.62
+       ],
+       "wert_breite": 35.31,
+       "breite": [
+        31.27,
+        38.01
+       ],
+       "wert_schwerpunkt_x": 79.24,
+       "schwerpunkt_x": [
+        74.95,
+        81.95
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 134,
+       "clips": 6,
+       "wert_hoehe": 11.09,
+       "hoehe": [
+        5.66,
+        15.62
+       ],
+       "wert_laenge": 22.98,
+       "laenge": [
+        19.58,
+        30.39
+       ],
+       "wert_breite": 26.43,
+       "breite": [
+        23.45,
+        32.8
+       ],
+       "wert_schwerpunkt_x": 21.99,
+       "schwerpunkt_x": [
+        17.97,
+        26.71
+       ]
+      },
+      "1": {
+       "bilder": 649,
+       "clips": 15,
+       "wert_hoehe": 39.2,
+       "hoehe": [
+        36.65,
+        42.0
+       ],
+       "wert_laenge": 28.21,
+       "laenge": [
+        26.73,
+        29.52
+       ],
+       "wert_breite": 37.5,
+       "breite": [
+        35.18,
+        40.52
+       ],
+       "wert_schwerpunkt_x": 52.19,
+       "schwerpunkt_x": [
+        49.49,
+        54.84
+       ]
+      },
+      "2": {
+       "bilder": 204,
+       "clips": 11,
+       "wert_hoehe": 65.28,
+       "hoehe": [
+        62.41,
+        70.43
+       ],
+       "wert_laenge": 23.83,
+       "laenge": [
+        21.06,
+        26.8
+       ],
+       "wert_breite": 30.14,
+       "breite": [
+        27.46,
+        31.89
+       ],
+       "wert_schwerpunkt_x": 77.6,
+       "schwerpunkt_x": [
+        75.18,
+        82.04
+       ]
+      }
+     }
+    },
+    "schichten_gt": {
+     "mit_ball": {
+      "0": {
+       "bilder": 71,
+       "clips": 4,
+       "wert_hoehe": 13.55,
+       "hoehe": [
+        8.37,
+        16.47
+       ],
+       "wert_laenge": 28.4,
+       "laenge": [
+        24.49,
+        30.7
+       ],
+       "wert_breite": 38.02,
+       "breite": [
+        29.39,
+        44.34
+       ],
+       "wert_schwerpunkt_x": 26.31,
+       "schwerpunkt_x": [
+        19.68,
+        30.44
+       ]
+      },
+      "1": {
+       "bilder": 576,
+       "clips": 14,
+       "wert_hoehe": 38.93,
+       "hoehe": [
+        33.39,
+        42.34
+       ],
+       "wert_laenge": 24.28,
+       "laenge": [
+        20.17,
+        29.95
+       ],
+       "wert_breite": 37.7,
+       "breite": [
+        35.81,
+        40.29
+       ],
+       "wert_schwerpunkt_x": 50.74,
+       "schwerpunkt_x": [
+        46.98,
+        53.17
+       ]
+      },
+      "2": {
+       "bilder": 277,
+       "clips": 7,
+       "wert_hoehe": 66.72,
+       "hoehe": [
+        62.92,
+        69.71
+       ],
+       "wert_laenge": 21.29,
+       "laenge": [
+        20.61,
+        21.86
+       ],
+       "wert_breite": 36.47,
+       "breite": [
+        32.0,
+        39.49
+       ],
+       "wert_schwerpunkt_x": 78.32,
+       "schwerpunkt_x": [
+        72.8,
+        82.46
+       ]
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 47,
+       "clips": 2,
+       "wert_hoehe": 11.3,
+       "hoehe": null,
+       "wert_laenge": 18.09,
+       "laenge": null,
+       "wert_breite": 20.84,
+       "breite": null,
+       "wert_schwerpunkt_x": 18.51,
+       "schwerpunkt_x": null
+      },
+      "1": {
+       "bilder": 554,
+       "clips": 11,
+       "wert_hoehe": 39.72,
+       "hoehe": [
+        36.55,
+        42.95
+       ],
+       "wert_laenge": 27.02,
+       "laenge": [
+        24.7,
+        28.97
+       ],
+       "wert_breite": 35.09,
+       "breite": [
+        33.0,
+        37.53
+       ],
+       "wert_schwerpunkt_x": 52.66,
+       "schwerpunkt_x": [
+        48.87,
+        56.2
+       ]
+      },
+      "2": {
+       "bilder": 127,
+       "clips": 6,
+       "wert_hoehe": 68.07,
+       "hoehe": [
+        65.07,
+        70.79
+       ],
+       "wert_laenge": 19.53,
+       "laenge": [
+        16.6,
+        21.86
+       ],
+       "wert_breite": 31.24,
+       "breite": [
+        26.74,
+        35.83
+       ],
+       "wert_schwerpunkt_x": 79.35,
+       "schwerpunkt_x": [
+        75.79,
+        82.27
+       ]
+      }
+     }
+    }
+   },
+   "B": {
+    "pipeline": {
+     "mit_ball": {
+      "bilder": 1809,
+      "bilder_sichtbar": 974,
+      "hoehe": 24.71,
+      "laenge": 23.59,
+      "breite": 34.66,
+      "schwerpunkt_x": 35.92,
+      "formation": "3-4-3",
+      "rollen": [
+       [
+        9.1,
+        10.7
+       ],
+       [
+        1.4,
+        -5.6
+       ],
+       [
+        -1.2,
+        -19.1
+       ],
+       [
+        10.5,
+        -8.4
+       ],
+       [
+        -7.1,
+        -2.5
+       ],
+       [
+        -8.9,
+        -10.5
+       ],
+       [
+        -1.8,
+        16.0
+       ],
+       [
+        7.4,
+        2.2
+       ],
+       [
+        -8.9,
+        6.4
+       ],
+       [
+        -0.7,
+        5.1
+       ]
+      ],
+      "linien_x": [
+       -8.3,
+       -0.57,
+       9.0
+      ],
+      "linienabstaende": [
+       7.73,
+       9.57
+      ],
+      "zonen": [
+       0.0925,
+       0.308,
+       0.0619,
+       0.057,
+       0.2234,
+       0.1699,
+       0.0132,
+       0.0469,
+       0.0274
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 2531,
+      "bilder_sichtbar": 1302,
+      "hoehe": 24.05,
+      "laenge": 19.93,
+      "breite": 28.87,
+      "schwerpunkt_x": 33.09,
+      "formation": "3-3-2-2",
+      "rollen": [
+       [
+        0.4,
+        0.4
+       ],
+       [
+        4.0,
+        12.3
+       ],
+       [
+        -1.9,
+        5.6
+       ],
+       [
+        8.1,
+        5.1
+       ],
+       [
+        -7.8,
+        -1.3
+       ],
+       [
+        9.3,
+        -5.1
+       ],
+       [
+        -5.5,
+        10.6
+       ],
+       [
+        -3.0,
+        -5.7
+       ],
+       [
+        -6.8,
+        -12.3
+       ],
+       [
+        5.2,
+        -13.8
+       ]
+      ],
+      "linien_x": [
+       -6.7,
+       -1.5,
+       6.65
+      ],
+      "linienabstaende": [
+       5.2,
+       8.15
+      ],
+      "zonen": [
+       0.0473,
+       0.313,
+       0.0963,
+       0.0431,
+       0.2104,
+       0.1676,
+       0.019,
+       0.0567,
+       0.0465
+      ]
+     }
+    },
+    "gt": {
+     "mit_ball": {
+      "bilder": 1700,
+      "bilder_sichtbar": 1018,
+      "hoehe": 26.15,
+      "laenge": 24.12,
+      "breite": 35.98,
+      "schwerpunkt_x": 37.76,
+      "formation": "3-4-3",
+      "rollen": [
+       [
+        8.3,
+        10.9
+       ],
+       [
+        10.5,
+        -10.1
+       ],
+       [
+        -7.7,
+        -3.6
+       ],
+       [
+        -9.2,
+        7.1
+       ],
+       [
+        -9.3,
+        -12.4
+       ],
+       [
+        1.6,
+        -4.1
+       ],
+       [
+        -1.0,
+        4.5
+       ],
+       [
+        -0.8,
+        -22.6
+       ],
+       [
+        8.5,
+        2.6
+       ],
+       [
+        -1.6,
+        16.1
+       ]
+      ],
+      "linien_x": [
+       -8.73,
+       -0.45,
+       9.1
+      ],
+      "linienabstaende": [
+       8.28,
+       9.55
+      ],
+      "zonen": [
+       0.0876,
+       0.2772,
+       0.0805,
+       0.0548,
+       0.2066,
+       0.2224,
+       0.0106,
+       0.0429,
+       0.0175
+      ]
+     },
+     "gegen_ball": {
+      "bilder": 2217,
+      "bilder_sichtbar": 1215,
+      "hoehe": 22.79,
+      "laenge": 20.0,
+      "breite": 30.04,
+      "schwerpunkt_x": 32.07,
+      "formation": "3-5-2",
+      "rollen": [
+       [
+        -1.1,
+        -5.0
+       ],
+       [
+        0.2,
+        1.7
+       ],
+       [
+        1.6,
+        -16.1
+       ],
+       [
+        2.1,
+        7.6
+       ],
+       [
+        -8.0,
+        -9.0
+       ],
+       [
+        9.9,
+        -7.0
+       ],
+       [
+        -6.6,
+        8.4
+       ],
+       [
+        -7.9,
+        -1.0
+       ],
+       [
+        2.0,
+        14.7
+       ],
+       [
+        9.0,
+        4.7
+       ]
+      ],
+      "linien_x": [
+       -7.5,
+       0.96,
+       9.45
+      ],
+      "linienabstaende": [
+       8.46,
+       8.49
+      ],
+      "zonen": [
+       0.0518,
+       0.342,
+       0.0598,
+       0.0588,
+       0.2118,
+       0.1462,
+       0.0223,
+       0.0551,
+       0.0521
+      ]
+     }
+    },
+    "fehler": {
+     "mit_ball": {
+      "hoehe": -1.44,
+      "laenge": -0.53,
+      "breite": -1.32,
+      "schwerpunkt_x": -1.84,
+      "rollenabstand_m": 1.36,
+      "gleiche_linienform": true,
+      "zonen_tv": 0.071,
+      "linienabstaende": [
+       -0.55,
+       0.02
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": 1.26,
+      "laenge": -0.07,
+      "breite": -1.17,
+      "schwerpunkt_x": 1.02,
+      "rollenabstand_m": 2.45,
+      "gleiche_linienform": false,
+      "zonen_tv": 0.06,
+      "linienabstaende": [
+       -3.26,
+       -0.34
+      ]
+     }
+    },
+    "ci": {
+     "mit_ball": {
+      "hoehe": [
+       20.93,
+       27.68
+      ],
+      "laenge": [
+       20.66,
+       27.22
+      ],
+      "breite": [
+       30.13,
+       40.12
+      ],
+      "schwerpunkt_x": [
+       30.92,
+       40.39
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       19.79,
+       28.0
+      ],
+      "laenge": [
+       17.92,
+       22.07
+      ],
+      "breite": [
+       27.57,
+       30.29
+      ],
+      "schwerpunkt_x": [
+       27.77,
+       38.0
+      ]
+     }
+    },
+    "ci_gt": {
+     "mit_ball": {
+      "hoehe": [
+       22.89,
+       28.91
+      ],
+      "laenge": [
+       21.31,
+       27.6
+      ],
+      "breite": [
+       32.06,
+       40.62
+      ],
+      "schwerpunkt_x": [
+       33.32,
+       42.05
+      ]
+     },
+     "gegen_ball": {
+      "hoehe": [
+       17.32,
+       29.5
+      ],
+      "laenge": [
+       17.46,
+       23.23
+      ],
+      "breite": [
+       26.55,
+       35.22
+      ],
+      "schwerpunkt_x": [
+       25.31,
+       40.34
+      ]
+     }
+    },
+    "clips": 19,
+    "schichten": {
+     "mit_ball": {
+      "0": {
+       "bilder": 389,
+       "clips": 11,
+       "wert_hoehe": 14.69,
+       "hoehe": [
+        12.04,
+        16.9
+       ],
+       "wert_laenge": 18.83,
+       "laenge": [
+        16.16,
+        21.35
+       ],
+       "wert_breite": 29.42,
+       "breite": [
+        24.17,
+        33.36
+       ],
+       "wert_schwerpunkt_x": 22.85,
+       "schwerpunkt_x": [
+        19.3,
+        25.75
+       ]
+      },
+      "1": {
+       "bilder": 585,
+       "clips": 13,
+       "wert_hoehe": 31.38,
+       "hoehe": [
+        29.64,
+        33.29
+       ],
+       "wert_laenge": 26.76,
+       "laenge": [
+        22.98,
+        31.02
+       ],
+       "wert_breite": 38.14,
+       "breite": [
+        32.09,
+        45.89
+       ],
+       "wert_schwerpunkt_x": 44.61,
+       "schwerpunkt_x": [
+        42.45,
+        46.76
+       ]
+      },
+      "2": {
+       "bilder": 0,
+       "clips": 0,
+       "wert_hoehe": null,
+       "hoehe": null,
+       "wert_laenge": null,
+       "laenge": null,
+       "wert_breite": null,
+       "breite": null,
+       "wert_schwerpunkt_x": null,
+       "schwerpunkt_x": null
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 669,
+       "clips": 13,
+       "wert_hoehe": 14.95,
+       "hoehe": [
+        13.24,
+        17.59
+       ],
+       "wert_laenge": 15.52,
+       "laenge": [
+        13.71,
+        17.17
+       ],
+       "wert_breite": 27.12,
+       "breite": [
+        25.34,
+        28.97
+       ],
+       "wert_schwerpunkt_x": 21.45,
+       "schwerpunkt_x": [
+        19.46,
+        24.42
+       ]
+      },
+      "1": {
+       "bilder": 632,
+       "clips": 12,
+       "wert_hoehe": 33.61,
+       "hoehe": [
+        32.41,
+        35.95
+       ],
+       "wert_laenge": 24.59,
+       "laenge": [
+        22.42,
+        27.57
+       ],
+       "wert_breite": 30.73,
+       "breite": [
+        29.07,
+        32.28
+       ],
+       "wert_schwerpunkt_x": 45.34,
+       "schwerpunkt_x": [
+        43.89,
+        48.67
+       ]
+      },
+      "2": {
+       "bilder": 1,
+       "clips": 1,
+       "wert_hoehe": 70.09,
+       "hoehe": null,
+       "wert_laenge": 25.93,
+       "laenge": null,
+       "wert_breite": 23.94,
+       "breite": null,
+       "wert_schwerpunkt_x": 82.91,
+       "schwerpunkt_x": null
+      }
+     }
+    },
+    "schichten_gt": {
+     "mit_ball": {
+      "0": {
+       "bilder": 356,
+       "clips": 10,
+       "wert_hoehe": 15.38,
+       "hoehe": [
+        11.67,
+        17.78
+       ],
+       "wert_laenge": 17.96,
+       "laenge": [
+        15.83,
+        19.74
+       ],
+       "wert_breite": 31.15,
+       "breite": [
+        27.04,
+        33.57
+       ],
+       "wert_schwerpunkt_x": 23.15,
+       "schwerpunkt_x": [
+        18.66,
+        25.88
+       ]
+      },
+      "1": {
+       "bilder": 662,
+       "clips": 12,
+       "wert_hoehe": 31.94,
+       "hoehe": [
+        30.6,
+        33.94
+       ],
+       "wert_laenge": 27.43,
+       "laenge": [
+        24.18,
+        31.08
+       ],
+       "wert_breite": 38.57,
+       "breite": [
+        33.11,
+        45.46
+       ],
+       "wert_schwerpunkt_x": 45.62,
+       "schwerpunkt_x": [
+        43.74,
+        48.13
+       ]
+      },
+      "2": {
+       "bilder": 0,
+       "clips": 0,
+       "wert_hoehe": null,
+       "hoehe": null,
+       "wert_laenge": null,
+       "laenge": null,
+       "wert_breite": null,
+       "breite": null,
+       "wert_schwerpunkt_x": null,
+       "schwerpunkt_x": null
+      }
+     },
+     "gegen_ball": {
+      "0": {
+       "bilder": 653,
+       "clips": 9,
+       "wert_hoehe": 12.65,
+       "hoehe": [
+        10.11,
+        17.05
+       ],
+       "wert_laenge": 15.2,
+       "laenge": [
+        14.16,
+        17.14
+       ],
+       "wert_breite": 25.15,
+       "breite": [
+        22.48,
+        29.69
+       ],
+       "wert_schwerpunkt_x": 19.16,
+       "schwerpunkt_x": [
+        16.41,
+        24.02
+       ]
+      },
+      "1": {
+       "bilder": 551,
+       "clips": 13,
+       "wert_hoehe": 34.17,
+       "hoehe": [
+        32.58,
+        37.31
+       ],
+       "wert_laenge": 25.45,
+       "laenge": [
+        23.04,
+        28.89
+       ],
+       "wert_breite": 35.67,
+       "breite": [
+        31.4,
+        41.65
+       ],
+       "wert_schwerpunkt_x": 46.58,
+       "schwerpunkt_x": [
+        44.19,
+        51.05
+       ]
+      },
+      "2": {
+       "bilder": 11,
+       "clips": 1,
+       "wert_hoehe": 54.71,
+       "hoehe": null,
+       "wert_laenge": 31.15,
+       "laenge": null,
+       "wert_breite": 38.79,
+       "breite": null,
+       "wert_schwerpunkt_x": 71.17,
+       "schwerpunkt_x": null
+      }
+     }
+    }
+   }
+  }
+ },
+ "aussagen": {
+  "pipeline": [
+   {
+    "key": "2|AB|mit_ball|0|laenge|B",
+    "spiel": "2",
+    "metrik": "laenge",
+    "text": "Spiel 2, mit ball, Kamera im eigenen Drittel: Länge (m) bei Team B größer (20.5 gegen 13.6 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "3|AB|mit_ball|2|breite|B",
+    "spiel": "3",
+    "metrik": "breite",
+    "text": "Spiel 3, mit ball, Kamera im gegnerischen Drittel: Breite (m) bei Team B größer (40.9 gegen 33.1 m)",
+    "gt_bestaetigt": true,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "3|A|phase|0|breite|gegen_ball",
+    "spiel": "3",
+    "metrik": "breite",
+    "text": "Spiel 3, Team A, Kamera im eigenen Drittel: Breite (m) gegen ball größer (28.0 mit gegen 32.4 m gegen den Ball)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "5|AB|mit_ball|0|hoehe|B",
+    "spiel": "5",
+    "metrik": "hoehe",
+    "text": "Spiel 5, mit ball, Kamera im eigenen Drittel: Höhe letzte Linie (m vom eigenen Tor) bei Team B größer (14.7 gegen 9.2 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "5|AB|gegen_ball|1|hoehe|A",
+    "spiel": "5",
+    "metrik": "hoehe",
+    "text": "Spiel 5, gegen ball, Kamera im Mitteldrittel: Höhe letzte Linie (m vom eigenen Tor) bei Team A größer (39.2 gegen 33.6 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "5|AB|gegen_ball|0|laenge|A",
+    "spiel": "5",
+    "metrik": "laenge",
+    "text": "Spiel 5, gegen ball, Kamera im eigenen Drittel: Länge (m) bei Team A größer (23.0 gegen 15.5 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "5|AB|gegen_ball|1|breite|A",
+    "spiel": "5",
+    "metrik": "breite",
+    "text": "Spiel 5, gegen ball, Kamera im Mitteldrittel: Breite (m) bei Team A größer (37.5 gegen 30.7 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": false
+   },
+   {
+    "key": "5|AB|mit_ball|1|schwerpunkt_x|A",
+    "spiel": "5",
+    "metrik": "schwerpunkt_x",
+    "text": "Spiel 5, mit ball, Kamera im Mitteldrittel: Schwerpunkt (m vom eigenen Tor) bei Team A größer (51.8 gegen 44.6 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   },
+   {
+    "key": "5|AB|gegen_ball|1|schwerpunkt_x|A",
+    "spiel": "5",
+    "metrik": "schwerpunkt_x",
+    "text": "Spiel 5, gegen ball, Kamera im Mitteldrittel: Schwerpunkt (m vom eigenen Tor) bei Team A größer (52.2 gegen 45.3 m)",
+    "gt_bestaetigt": false,
+    "gt_gegenteil": false,
+    "gt_gleiche_richtung": true
+   }
+  ],
+  "nur_gt": [
+   {
+    "key": "2|AB|gegen_ball|0|hoehe|B",
+    "spiel": "2",
+    "metrik": "hoehe",
+    "text": "Spiel 2, gegen ball, Kamera im eigenen Drittel: Höhe letzte Linie (m vom eigenen Tor) bei Team B größer (19.6 gegen 8.6 m)"
+   },
+   {
+    "key": "2|B|phase|0|hoehe|gegen_ball",
+    "spiel": "2",
+    "metrik": "hoehe",
+    "text": "Spiel 2, Team B, Kamera im eigenen Drittel: Höhe letzte Linie (m vom eigenen Tor) gegen ball größer (9.3 mit gegen 19.6 m gegen den Ball)"
+   },
+   {
+    "key": "2|AB|gegen_ball|0|schwerpunkt_x|B",
+    "spiel": "2",
+    "metrik": "schwerpunkt_x",
+    "text": "Spiel 2, gegen ball, Kamera im eigenen Drittel: Schwerpunkt (m vom eigenen Tor) bei Team B größer (23.6 gegen 14.5 m)"
+   },
+   {
+    "key": "2|B|phase|0|schwerpunkt_x|gegen_ball",
+    "spiel": "2",
+    "metrik": "schwerpunkt_x",
+    "text": "Spiel 2, Team B, Kamera im eigenen Drittel: Schwerpunkt (m vom eigenen Tor) gegen ball größer (17.2 mit gegen 23.6 m gegen den Ball)"
+   },
+   {
+    "key": "3|AB|mit_ball|0|hoehe|B",
+    "spiel": "3",
+    "metrik": "hoehe",
+    "text": "Spiel 3, mit ball, Kamera im eigenen Drittel: Höhe letzte Linie (m vom eigenen Tor) bei Team B größer (20.5 gegen 14.2 m)"
+   },
+   {
+    "key": "3|AB|mit_ball|2|hoehe|A",
+    "spiel": "3",
+    "metrik": "hoehe",
+    "text": "Spiel 3, mit ball, Kamera im gegnerischen Drittel: Höhe letzte Linie (m vom eigenen Tor) bei Team A größer (72.9 gegen 64.1 m)"
+   },
+   {
+    "key": "3|B|phase|0|hoehe|mit_ball",
+    "spiel": "3",
+    "metrik": "hoehe",
+    "text": "Spiel 3, Team B, Kamera im eigenen Drittel: Höhe letzte Linie (m vom eigenen Tor) mit ball größer (20.5 mit gegen 12.7 m gegen den Ball)"
+   },
+   {
+    "key": "3|AB|gegen_ball|0|breite|A",
+    "spiel": "3",
+    "metrik": "breite",
+    "text": "Spiel 3, gegen ball, Kamera im eigenen Drittel: Breite (m) bei Team A größer (31.6 gegen 23.1 m)"
+   },
+   {
+    "key": "3|AB|gegen_ball|2|breite|B",
+    "spiel": "3",
+    "metrik": "breite",
+    "text": "Spiel 3, gegen ball, Kamera im gegnerischen Drittel: Breite (m) bei Team B größer (39.0 gegen 25.3 m)"
+   },
+   {
+    "key": "3|A|phase|2|breite|mit_ball",
+    "spiel": "3",
+    "metrik": "breite",
+    "text": "Spiel 3, Team A, Kamera im gegnerischen Drittel: Breite (m) mit ball größer (36.5 mit gegen 25.3 m gegen den Ball)"
+   },
+   {
+    "key": "3|AB|mit_ball|2|schwerpunkt_x|A",
+    "spiel": "3",
+    "metrik": "schwerpunkt_x",
+    "text": "Spiel 3, mit ball, Kamera im gegnerischen Drittel: Schwerpunkt (m vom eigenen Tor) bei Team A größer (84.2 gegen 76.0 m)"
+   },
+   {
+    "key": "5|AB|mit_ball|0|laenge|A",
+    "spiel": "5",
+    "metrik": "laenge",
+    "text": "Spiel 5, mit ball, Kamera im eigenen Drittel: Länge (m) bei Team A größer (28.4 gegen 18.0 m)"
+   }
+  ],
+  "bestaetigt": 1,
+  "gleiche_richtung": 8,
+  "falsch": 0,
+  "n_pipeline": 9,
+  "n_gt": 13,
+  "tests": 144
+ }
+}
