@@ -90,6 +90,20 @@ contributed, what did not work and why: [`docs/report.md`](docs/report.md) and
 - **Camera model.** One main camera at a fixed position, no lens distortion, pitch fixed at 105 x 68 m;
   high balls are projected onto the grass.
 
+## Next steps
+
+- **Jersey numbers and re-identification.** The pipeline reads no jersey numbers, which official GS-HOTA
+  requires, so it stays at 14.2 % on valid (64.7 % when only location is scored), and tracks cannot be linked
+  across clips ([report, section 7](docs/report.md#7-limitations), "Identity"). Reading numbers or
+  re-identifying players would aim to keep identities across camera cuts and lower ID switches (291 per minute
+  on valid); this has not been measured.
+- **A dedicated cue for goalkeeper and referee roles.** Two referee rules built on colour, detector shares and
+  position were measured and rejected, because these cues do not separate an advanced goalkeeper from the
+  referee ([report, section 6](docs/report.md#6-negative-results), referee rules versions 2 and 3).
+- **A full match instead of 30-second clips.** A team has only 20 to 37 ground-truth passes per match in this
+  data, and few team comparisons are supported even in the ground truth; whole halves would be needed
+  ([report, section 7](docs/report.md#7-limitations), "30-second clips do not carry tactics").
+
 ## Installation
 
 Tested with Python 3.13 on macOS (Apple silicon, `mps`); CUDA and CPU are picked automatically.
@@ -171,6 +185,10 @@ output of the given pipeline key:
 ```bash
 python render_demo.py --split valid --clips SNGS-088 --pos all --key <key printed by bench.py>
 ```
+
+The three scripts in `dev/` reproduce material described in the report: `demo_excerpts.py` picks the demo clips
+and their excerpts, `demo_stills.py` renders stills of single processing steps, and `rescore_baseline.py`
+re-evaluates the cached baseline outputs with the current `bench.py`.
 
 ## Documentation
 
